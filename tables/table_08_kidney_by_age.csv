@@ -1,0 +1,2 @@
+status,reason
+unavailable,"No numeric rows match the configured series. It needs stratification 'Age'; the file has ['Gender', 'Overall', 'Race/Ethnicity']."

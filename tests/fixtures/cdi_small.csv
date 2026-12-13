@@ -1,0 +1,19 @@
+YearStart,YearEnd,LocationAbbr,LocationDesc,DataSource,Topic,Question,Response,DataValueUnit,DataValueType,DataValue,DataValueAlt,DataValueFootnoteSymbol,DatavalueFootnote,LowConfidenceLimit,HighConfidenceLimit,StratificationCategory1,Stratification1
+2008,2012,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,"per 100,000",Average Annual Age-adjusted Rate,100.0,100.0,,,99.0,103.0,Overall,Overall
+2008,2012,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,,Average Annual Number,600,600,,,,,Gender,Male
+2008,2012,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,,Average Annual Number,500,500,,,,,Gender,Female
+2009,2013,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,"per 100,000",Average Annual Age-adjusted Rate,101.5,101.5,,,99.0,103.0,Overall,Overall
+2009,2013,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,,Average Annual Number,600,600,,,,,Gender,Male
+2009,2013,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,,Average Annual Number,500,500,,,,,Gender,Female
+2010,2014,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,"per 100,000",Average Annual Age-adjusted Rate,102.0,102.0,,,99.0,103.0,Overall,Overall
+2010,2014,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,,Average Annual Number,600,600,,,,,Gender,Male
+2010,2014,US,United States,Statewide central cancer registries,Cancer,"Invasive cancer (all sites combined), incidence",,,Average Annual Number,500,500,,,,,Gender,Female
+2021,2021,US,United States,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Age-adjusted Prevalence,2.9,2.9,,,1.0,4.0,Overall,Overall
+2021,2021,GA,Georgia,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Age-adjusted Prevalence,3.9,3.9,,,1.0,4.0,Overall,Overall
+2021,2021,VT,Vermont,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Age-adjusted Prevalence,1.7,1.7,,,1.0,4.0,Overall,Overall
+2021,2021,US,United States,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Crude Prevalence,1.0,1.0,,,0.5,8.0,Age,18-44
+2021,2021,US,United States,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Crude Prevalence,3.0,3.0,,,0.5,8.0,Age,45-64
+2021,2021,US,United States,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Crude Prevalence,7.0,7.0,,,0.5,8.0,Age,65+
+2021,2021,GU,Guam,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Age-adjusted Prevalence,*,,*,Data not shown,,,Overall,Overall
+2020,2020,VT,Vermont,BRFSS,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,,%,Age-adjusted Prevalence,,,-,No data available,,,Overall,Overall
+2019,2019,GA,Georgia,BRFSS,Asthma,Current asthma prevalence among adults,,%,Crude Prevalence,9.1,9.1,,,8.0,10.2,Overall,Overall

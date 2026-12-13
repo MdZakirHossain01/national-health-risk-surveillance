@@ -1,0 +1,519 @@
+year_start,topic,question,datavaluetype,datavalueunit,rows,numeric_rows,suppressed_rows
+2008,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,368,48
+2008,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,368,48
+2008,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,368,48
+2008,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,333,83
+2008,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,333,83
+2008,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,333,83
+2008,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,264,152
+2008,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,264,152
+2008,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,264,152
+2008,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,214,202
+2008,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,214,202
+2008,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,214,202
+2008,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,374,42
+2008,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,374,42
+2008,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,374,42
+2008,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,362,54
+2008,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,362,54
+2008,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,362,54
+2008,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,265,151
+2008,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,265,151
+2008,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,265,151
+2008,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,244,172
+2008,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,244,172
+2008,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,244,172
+2008,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,401,15
+2008,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,401,15
+2008,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,401,15
+2008,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,396,20
+2008,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,396,20
+2008,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,396,20
+2008,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,267,149
+2008,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,267,149
+2008,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,267,149
+2008,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,327,89
+2008,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,327,89
+2008,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,327,89
+2008,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,331,85
+2008,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,331,85
+2008,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,331,85
+2008,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,322,94
+2008,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,322,94
+2008,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,322,94
+2008,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,295,121
+2008,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,295,121
+2008,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,295,121
+2008,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,237,179
+2008,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,237,179
+2008,Cancer,"Melanoma, mortality",Average Annual Number,,416,237,179
+2009,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,367,49
+2009,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,367,49
+2009,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,367,49
+2009,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,333,83
+2009,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,333,83
+2009,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,333,83
+2009,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,269,147
+2009,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,269,147
+2009,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,269,147
+2009,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,214,202
+2009,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,214,202
+2009,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,214,202
+2009,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,378,38
+2009,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,378,38
+2009,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,378,38
+2009,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,361,55
+2009,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,361,55
+2009,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,361,55
+2009,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,267,149
+2009,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,267,149
+2009,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,267,149
+2009,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,249,167
+2009,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,249,167
+2009,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,249,167
+2009,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,401,15
+2009,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,401,15
+2009,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,401,15
+2009,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,395,21
+2009,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,395,21
+2009,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,395,21
+2009,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,265,151
+2009,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,265,151
+2009,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,265,151
+2009,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,329,87
+2009,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,329,87
+2009,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,329,87
+2009,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,333,83
+2009,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,333,83
+2009,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,333,83
+2009,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,324,92
+2009,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,324,92
+2009,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,324,92
+2009,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,295,121
+2009,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,295,121
+2009,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,295,121
+2009,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,237,179
+2009,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,237,179
+2009,Cancer,"Melanoma, mortality",Average Annual Number,,416,237,179
+2010,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,371,45
+2010,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,371,45
+2010,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,371,45
+2010,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,337,79
+2010,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,337,79
+2010,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,337,79
+2010,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,270,146
+2010,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,270,146
+2010,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,270,146
+2010,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,216,200
+2010,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,216,200
+2010,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,216,200
+2010,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,380,36
+2010,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,380,36
+2010,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,380,36
+2010,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,362,54
+2010,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,362,54
+2010,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,362,54
+2010,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,271,145
+2010,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,271,145
+2010,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,271,145
+2010,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,247,169
+2010,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,247,169
+2010,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,247,169
+2010,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,402,14
+2010,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,402,14
+2010,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,402,14
+2010,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,397,19
+2010,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,397,19
+2010,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,397,19
+2010,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,264,152
+2010,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,264,152
+2010,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,264,152
+2010,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,331,85
+2010,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,331,85
+2010,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,331,85
+2010,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,334,82
+2010,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,334,82
+2010,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,334,82
+2010,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,325,91
+2010,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,325,91
+2010,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,325,91
+2010,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,301,115
+2010,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,301,115
+2010,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,301,115
+2010,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,239,177
+2010,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,239,177
+2010,Cancer,"Melanoma, mortality",Average Annual Number,,416,239,177
+2010,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,328,81
+2010,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,328,81
+2010,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,328,81
+2011,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,374,42
+2011,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,374,42
+2011,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,374,42
+2011,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,335,81
+2011,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,335,81
+2011,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,335,81
+2011,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,273,143
+2011,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,273,143
+2011,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,273,143
+2011,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,213,203
+2011,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,213,203
+2011,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,213,203
+2011,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,381,35
+2011,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,381,35
+2011,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,381,35
+2011,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,363,53
+2011,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,363,53
+2011,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,363,53
+2011,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,272,144
+2011,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,272,144
+2011,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,272,144
+2011,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,248,168
+2011,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,248,168
+2011,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,248,168
+2011,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,402,14
+2011,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,402,14
+2011,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,402,14
+2011,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,398,18
+2011,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,398,18
+2011,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,398,18
+2011,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,265,151
+2011,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,265,151
+2011,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,265,151
+2011,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,333,83
+2011,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,333,83
+2011,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,333,83
+2011,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,335,81
+2011,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,335,81
+2011,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,335,81
+2011,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,327,89
+2011,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,327,89
+2011,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,327,89
+2011,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,303,113
+2011,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,303,113
+2011,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,303,113
+2011,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,236,180
+2011,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,236,180
+2011,Cancer,"Melanoma, mortality",Average Annual Number,,416,236,180
+2011,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2011,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2011,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2011,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2011,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,333,76
+2011,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,333,76
+2011,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,333,76
+2011,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,269,166
+2011,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,267,168
+2012,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,377,39
+2012,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,377,39
+2012,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,377,39
+2012,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,334,82
+2012,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,334,82
+2012,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,334,82
+2012,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,275,141
+2012,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,275,141
+2012,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,275,141
+2012,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,213,203
+2012,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,213,203
+2012,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,213,203
+2012,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,382,34
+2012,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,382,34
+2012,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,382,34
+2012,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,365,51
+2012,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,365,51
+2012,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,365,51
+2012,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,273,143
+2012,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,273,143
+2012,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,273,143
+2012,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,252,164
+2012,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,252,164
+2012,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,252,164
+2012,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Age-adjusted Prevalence,%,435,354,81
+2012,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Crude Prevalence,%,435,354,81
+2012,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,402,14
+2012,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,402,14
+2012,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,402,14
+2012,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,399,17
+2012,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,399,17
+2012,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,399,17
+2012,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,266,150
+2012,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,266,150
+2012,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,266,150
+2012,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,334,82
+2012,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,334,82
+2012,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,334,82
+2012,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,336,80
+2012,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,336,80
+2012,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,336,80
+2012,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,330,86
+2012,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,330,86
+2012,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,330,86
+2012,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,301,115
+2012,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,301,115
+2012,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,301,115
+2012,Cancer,Mammography use among women aged 50-74 years,Age-adjusted Prevalence,%,325,196,129
+2012,Cancer,Mammography use among women aged 50-74 years,Crude Prevalence,%,325,196,129
+2012,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,237,179
+2012,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,237,179
+2012,Cancer,"Melanoma, mortality",Average Annual Number,,416,237,179
+2012,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Age-adjusted Prevalence,%,325,237,88
+2012,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Crude Prevalence,%,325,237,88
+2012,Cancer,Recent Papanicolaou smear use among women aged 21-44 years,Crude Prevalence,%,325,198,127
+2012,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2012,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2012,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2012,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2012,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,334,75
+2012,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,334,75
+2012,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,334,75
+2012,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,268,167
+2012,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,266,169
+2013,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,378,38
+2013,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,378,38
+2013,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,378,38
+2013,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,337,79
+2013,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,337,79
+2013,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,337,79
+2013,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,275,141
+2013,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,275,141
+2013,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,275,141
+2013,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,215,201
+2013,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,215,201
+2013,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,215,201
+2013,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,380,36
+2013,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,380,36
+2013,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,380,36
+2013,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,368,48
+2013,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,368,48
+2013,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,368,48
+2013,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,277,139
+2013,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,277,139
+2013,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,277,139
+2013,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,254,162
+2013,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,254,162
+2013,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,254,162
+2013,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,402,14
+2013,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,402,14
+2013,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,402,14
+2013,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,398,18
+2013,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,398,18
+2013,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,398,18
+2013,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,266,150
+2013,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,266,150
+2013,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,266,150
+2013,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,336,80
+2013,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,336,80
+2013,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,336,80
+2013,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,334,82
+2013,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,334,82
+2013,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,334,82
+2013,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,330,86
+2013,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,330,86
+2013,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,330,86
+2013,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,300,116
+2013,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,300,116
+2013,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,300,116
+2013,Cancer,Mammography use among women aged 50-74 years,Age-adjusted Prevalence,%,325,19,306
+2013,Cancer,Mammography use among women aged 50-74 years,Crude Prevalence,%,325,19,306
+2013,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,238,178
+2013,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,238,178
+2013,Cancer,"Melanoma, mortality",Average Annual Number,,416,238,178
+2013,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Age-adjusted Prevalence,%,325,21,304
+2013,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Crude Prevalence,%,325,21,304
+2013,Cancer,Recent Papanicolaou smear use among women aged 21-44 years,Crude Prevalence,%,325,19,306
+2013,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2013,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2013,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2013,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2013,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,324,85
+2013,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,324,85
+2013,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,324,85
+2013,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,268,167
+2013,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,266,169
+2014,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,379,37
+2014,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,379,37
+2014,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,379,37
+2014,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,336,80
+2014,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,336,80
+2014,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,336,80
+2014,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,276,140
+2014,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,276,140
+2014,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,276,140
+2014,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,215,201
+2014,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,215,201
+2014,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,215,201
+2014,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,381,35
+2014,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,381,35
+2014,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,381,35
+2014,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,368,48
+2014,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,368,48
+2014,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,368,48
+2014,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,280,136
+2014,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,280,136
+2014,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,280,136
+2014,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,259,157
+2014,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,259,157
+2014,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,259,157
+2014,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Age-adjusted Prevalence,%,435,361,74
+2014,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Crude Prevalence,%,435,361,74
+2014,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,402,14
+2014,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,402,14
+2014,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,402,14
+2014,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,399,17
+2014,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,399,17
+2014,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,399,17
+2014,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,269,147
+2014,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,269,147
+2014,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,269,147
+2014,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,338,78
+2014,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,338,78
+2014,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,338,78
+2014,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,337,79
+2014,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,337,79
+2014,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,337,79
+2014,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,331,85
+2014,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,331,85
+2014,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,331,85
+2014,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,303,113
+2014,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,303,113
+2014,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,303,113
+2014,Cancer,Mammography use among women aged 50-74 years,Age-adjusted Prevalence,%,325,195,130
+2014,Cancer,Mammography use among women aged 50-74 years,Crude Prevalence,%,325,194,131
+2014,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,239,177
+2014,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,239,177
+2014,Cancer,"Melanoma, mortality",Average Annual Number,,416,239,177
+2014,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Age-adjusted Prevalence,%,325,227,98
+2014,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Crude Prevalence,%,325,227,98
+2014,Cancer,Recent Papanicolaou smear use among women aged 21-44 years,Crude Prevalence,%,325,188,137
+2014,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2014,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2014,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2014,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2014,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,326,83
+2014,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,326,83
+2014,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,326,83
+2014,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,272,163
+2014,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,263,172
+2015,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,380,36
+2015,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Crude Rate,"per 100,000",416,380,36
+2015,Cancer,"Cancer of the colon and rectum (colorectal), incidence",Average Annual Number,,416,380,36
+2015,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,338,78
+2015,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Crude Rate,"per 100,000",416,338,78
+2015,Cancer,"Cancer of the colon and rectum (colorectal), mortality",Average Annual Number,,416,338,78
+2015,Cancer,"Cancer of the female breast, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,279,137
+2015,Cancer,"Cancer of the female breast, mortality",Average Annual Crude Rate,"per 100,000",416,279,137
+2015,Cancer,"Cancer of the female breast, mortality",Average Annual Number,,416,279,137
+2015,Cancer,"Cancer of the female cervix, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,215,201
+2015,Cancer,"Cancer of the female cervix, mortality",Average Annual Crude Rate,"per 100,000",416,215,201
+2015,Cancer,"Cancer of the female cervix, mortality",Average Annual Number,,416,215,201
+2015,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,383,33
+2015,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Crude Rate,"per 100,000",416,383,33
+2015,Cancer,"Cancer of the lung and bronchus, incidence",Average Annual Number,,416,383,33
+2015,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,370,46
+2015,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Crude Rate,"per 100,000",416,370,46
+2015,Cancer,"Cancer of the lung and bronchus, mortality",Average Annual Number,,416,370,46
+2015,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,281,135
+2015,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Crude Rate,"per 100,000",416,281,135
+2015,Cancer,"Cancer of the oral cavity and pharynx, mortality",Average Annual Number,,416,281,135
+2015,Cancer,"Cancer of the prostate, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,258,158
+2015,Cancer,"Cancer of the prostate, mortality",Average Annual Crude Rate,"per 100,000",416,258,158
+2015,Cancer,"Cancer of the prostate, mortality",Average Annual Number,,416,258,158
+2015,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Age-adjusted Prevalence,%,435,77,358
+2015,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Crude Prevalence,%,435,77,358
+2015,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",416,402,14
+2015,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Crude Rate,"per 100,000",416,402,14
+2015,Cancer,"Invasive cancer (all sites combined), incidence",Average Annual Number,,416,402,14
+2015,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Age-adjusted Rate,"per 100,000",416,397,19
+2015,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Crude Rate,"per 100,000",416,397,19
+2015,Cancer,"Invasive cancer (all sites combined), mortality",Average Annual Number,,416,397,19
+2015,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,270,146
+2015,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Crude Rate,"per 100,000",416,270,146
+2015,Cancer,"Invasive cancer of the cervix, incidence",Average Annual Number,,416,270,146
+2015,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,337,79
+2015,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Crude Rate,"per 100,000",416,337,79
+2015,Cancer,"Invasive cancer of the female breast, incidence",Average Annual Number,,416,337,79
+2015,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,340,76
+2015,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Crude Rate,"per 100,000",416,340,76
+2015,Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",Average Annual Number,,416,340,76
+2015,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,332,84
+2015,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Crude Rate,"per 100,000",416,332,84
+2015,Cancer,"Invasive cancer of the prostate, incidence",Average Annual Number,,416,332,84
+2015,Cancer,"Invasive melanoma, incidence",Average Annual Age-adjusted Rate,"per 100,000",416,301,115
+2015,Cancer,"Invasive melanoma, incidence",Average Annual Crude Rate,"per 100,000",416,301,115
+2015,Cancer,"Invasive melanoma, incidence",Average Annual Number,,416,301,115
+2015,Cancer,Mammography use among women aged 50-74 years,Age-adjusted Prevalence,%,325,27,298
+2015,Cancer,Mammography use among women aged 50-74 years,Crude Prevalence,%,325,27,298
+2015,Cancer,"Melanoma, mortality",Average Annual Age-adjusted Rate,"per 100,000",416,238,178
+2015,Cancer,"Melanoma, mortality",Average Annual Crude Rate,"per 100,000",416,238,178
+2015,Cancer,"Melanoma, mortality",Average Annual Number,,416,238,178
+2015,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Age-adjusted Prevalence,%,325,27,298
+2015,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Crude Prevalence,%,325,27,298
+2015,Cancer,Recent Papanicolaou smear use among women aged 21-44 years,Crude Prevalence,%,325,25,300
+2015,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2015,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2015,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2015,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2015,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,327,82
+2015,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,327,82
+2015,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,327,82
+2015,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,271,164
+2015,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,266,169
+2016,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Age-adjusted Prevalence,%,435,363,72
+2016,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Crude Prevalence,%,435,363,72
+2016,Cancer,Mammography use among women aged 50-74 years,Age-adjusted Prevalence,%,325,201,124
+2016,Cancer,Mammography use among women aged 50-74 years,Crude Prevalence,%,325,201,124
+2016,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Age-adjusted Prevalence,%,325,195,130
+2016,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Crude Prevalence,%,325,195,130
+2016,Cancer,Recent Papanicolaou smear use among women aged 21-44 years,Crude Prevalence,%,325,167,158
+2016,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2016,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2016,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2016,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2016,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,333,76
+2016,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,333,76
+2016,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,333,76
+2016,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,274,161
+2016,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,273,162
+2017,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2017,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2017,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2017,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2017,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,333,76
+2017,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,333,76
+2017,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,333,76
+2017,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,275,160
+2017,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,269,166
+2018,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Age-adjusted Prevalence,%,435,362,73
+2018,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Crude Prevalence,%,435,361,74
+2018,Cancer,Mammography use among women aged 50-74 years,Age-adjusted Prevalence,%,325,191,134
+2018,Cancer,Mammography use among women aged 50-74 years,Crude Prevalence,%,325,190,135
+2018,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Age-adjusted Prevalence,%,325,223,102
+2018,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Crude Prevalence,%,325,223,102
+2018,Cancer,Recent Papanicolaou smear use among women aged 21-44 years,Crude Prevalence,%,325,190,135
+2018,Chronic Kidney Disease,Incidence of treated end-stage renal disease,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2018,Chronic Kidney Disease,Incidence of treated end-stage renal disease,Number,"cases per 1,000,000",52,52,0
+2018,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,"Adjusted by age, sex, race and ethnicity","cases per 1,000,000",52,52,0
+2018,Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,Number,"cases per 1,000,000",52,52,0
+2018,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,335,74
+2018,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,335,74
+2018,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,335,74
+2018,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,273,162
+2018,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,268,167
+2019,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,340,69
+2019,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,340,69
+2019,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,340,69
+2019,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,269,166
+2019,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,264,171
+2020,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Age-adjusted Prevalence,%,435,351,84
+2020,Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",Crude Prevalence,%,435,351,84
+2020,Cancer,Mammography use among women aged 50-74 years,Age-adjusted Prevalence,%,325,190,135
+2020,Cancer,Mammography use among women aged 50-74 years,Crude Prevalence,%,325,189,136
+2020,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Age-adjusted Prevalence,%,325,229,96
+2020,Cancer,Papanicolaou smear use among adult women aged 21-65 years,Crude Prevalence,%,325,229,96
+2020,Cancer,Recent Papanicolaou smear use among women aged 21-44 years,Crude Prevalence,%,325,190,135
+2020,Chronic Kidney Disease,Mortality with end-stage renal disease,Age-adjusted Rate,"cases per 100,000",409,350,59
+2020,Chronic Kidney Disease,Mortality with end-stage renal disease,Crude Rate,"cases per 100,000",409,350,59
+2020,Chronic Kidney Disease,Mortality with end-stage renal disease,Number,,409,350,59
+2020,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,269,166
+2020,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,266,169
+2021,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Age-adjusted Prevalence,%,435,266,169
+2021,Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,Crude Prevalence,%,435,260,175

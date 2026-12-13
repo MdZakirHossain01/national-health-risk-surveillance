@@ -1,0 +1,24 @@
+check,status,detail
+required_columns,pass,all present
+years_within_bounds,pass,0 rows outside 2001-2021
+suppressed_not_numeric,pass,0 suppressed rows with a number
+interval_order,pass,0 rows with high < low
+duplicate_keys,pass,0 rows share a key
+table_01_dataset_provenance,pass,13 rows
+table_02_schema_and_missingness,pass,34 rows
+table_03_scope_match_summary,pass,24 rows
+table_04_year_topic_question_measure_summary,pass,518 rows
+table_05_cancer_trend,pass,8 rows
+table_06_kidney_state_comparison,pass,55 rows
+table_07_cancer_by_sex_year,pass,16 rows
+table_08_kidney_by_age,warn,marked unavailable
+table_09_footnotes_by_year,pass,16 rows
+table_10_precision_or_confidence_summary,pass,72 rows
+figure_01_cancer_trend,pass,8 source rows
+figure_02_kidney_states,pass,55 source rows
+figure_03_cancer_by_sex,pass,16 source rows
+figure_04_kidney_by_age,warn,"unavailable: No numeric rows match the configured series. It needs stratification 'Age'; the file has ['Gender', 'Overall', 'Race/Ethnicity']."
+figure_05_footnotes_by_year,pass,1185676 source rows
+figure_06_state_percentile,pass,1185676 source rows
+figure_07_topic_percentile,pass,1185676 source rows
+figure_08_integrated,pass,1185676 source rows

@@ -1,0 +1,9 @@
+{
+  "figure": 6,
+  "available": true,
+  "title": "Percentile rank of summed upper confidence limits, by location",
+  "note": "Reflects volume of data, NOT reliability",
+  "snapshot_label": "paper_cited_mirror_not_verifiable_against_cdc",
+  "filters": "all rows, all topics",
+  "source_rows": 1185676
+}

@@ -1,0 +1,9 @@
+question,datavaluetype,datavalueunit,datasource,stratificationcategory1,stratification1,locationabbr,locationdesc,year_start,year_end,data_value_num,low_confidence_limit_num,high_confidence_limit_num,is_suppressed,datavaluefootnote
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2008,2012,472.0,471.6,472.3,False,
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2009,2013,466.5,466.2,466.8,False,
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2010,2014,461.4,461.1,461.7,False,
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2011,2015,459.0,458.7,459.3,False,
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2012,2016,455.9,455.5,456.2,False,
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2013,2017,454.6,454.3,454.9,False,
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2014,2018,452.4,452.1,452.7,False,
+"Invasive cancer (all sites combined), incidence",Average Annual Age-adjusted Rate,"per 100,000",Statewide central cancer registries,Overall,Overall,US,United States,2015,2019,449.2,448.9,449.5,False,

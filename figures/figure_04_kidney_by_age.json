@@ -1,0 +1,14 @@
+{
+  "figure": 4,
+  "available": false,
+  "reason": "No numeric rows match the configured series. It needs stratification 'Age'; the file has ['Gender', 'Overall', 'Race/Ethnicity'].",
+  "snapshot_label": "paper_cited_mirror_not_verifiable_against_cdc",
+  "filters": {
+    "question": "Prevalence of chronic kidney disease among adults aged >= 18 years",
+    "datavaluetype": "Crude Prevalence",
+    "datavalueunit": "%",
+    "datasource": "BRFSS",
+    "stratificationcategory1": "Age",
+    "locationabbr": "US"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "figure": 5,
+  "available": true,
+  "title": "Rows carrying a data footnote, by start year",
+  "note": "All CDI topics",
+  "snapshot_label": "paper_cited_mirror_not_verifiable_against_cdc",
+  "filters": "all rows, all topics",
+  "source_rows": 1185676
+}

@@ -1,0 +1,25 @@
+topic,question,rows,first_year,last_year
+Cancer,"Cancer of the colon and rectum (colorectal), incidence",9984,2008,2015
+Cancer,"Cancer of the colon and rectum (colorectal), mortality",9984,2008,2015
+Cancer,"Cancer of the female breast, mortality",9984,2008,2015
+Cancer,"Cancer of the female cervix, mortality",9984,2008,2015
+Cancer,"Cancer of the lung and bronchus, incidence",9984,2008,2015
+Cancer,"Cancer of the lung and bronchus, mortality",9984,2008,2015
+Cancer,"Cancer of the oral cavity and pharynx, mortality",9984,2008,2015
+Cancer,"Cancer of the prostate, mortality",9984,2008,2015
+Cancer,"Fecal occult blood test, sigmoidoscopy, or colonoscopy among adults aged 50-75 years",5220,2012,2020
+Cancer,"Invasive cancer (all sites combined), incidence",9984,2008,2015
+Cancer,"Invasive cancer (all sites combined), mortality",9984,2008,2015
+Cancer,"Invasive cancer of the cervix, incidence",9984,2008,2015
+Cancer,"Invasive cancer of the female breast, incidence",9984,2008,2015
+Cancer,"Invasive cancer of the oral cavity or pharynx, incidence",9984,2008,2015
+Cancer,"Invasive cancer of the prostate, incidence",9984,2008,2015
+Cancer,"Invasive melanoma, incidence",9984,2008,2015
+Cancer,Mammography use among women aged 50-74 years,4550,2012,2020
+Cancer,"Melanoma, mortality",9984,2008,2015
+Cancer,Papanicolaou smear use among adult women aged 21-65 years,4550,2012,2020
+Cancer,Recent Papanicolaou smear use among women aged 21-44 years,2275,2012,2020
+Chronic Kidney Disease,Incidence of treated end-stage renal disease,832,2011,2018
+Chronic Kidney Disease,Incidence of treated end-stage renal disease attributed to diabetes,832,2011,2018
+Chronic Kidney Disease,Mortality with end-stage renal disease,13497,2010,2020
+Chronic Kidney Disease,Prevalence of chronic kidney disease among adults aged >= 18 years,9570,2011,2021

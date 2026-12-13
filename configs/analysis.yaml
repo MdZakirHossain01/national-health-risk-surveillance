@@ -1,0 +1,67 @@
+source:
+  default: paper_mirror
+  paper_mirror:
+    # Dataset link cited by the paper as reference [20]. It is a third-party mirror of the
+    # CDC "2023 Release" file, not a CDC server.
+    url: https://www.kaggle.com/api/v1/datasets/download/negmgh/us-chronic-disease-indicators-cdi-2023-release
+    page: https://www.kaggle.com/datasets/negmgh/us-chronic-disease-indicators-cdi-2023-release
+    official_dataset_id: g4ie-h725   # CDC id of this release; no longer publicly readable
+    archived: zip
+    expected_sha256: 54adb277e796d7fe2d0040e065a17586764babd2179a2cb52d38fbe74624765d
+    snapshot_label: paper_cited_mirror_not_verifiable_against_cdc
+  cdc_current:
+    url: "https://data.cdc.gov/resource/hksd-2xuw.csv?$limit=5000000"
+    page: https://data.cdc.gov/d/hksd-2xuw
+    official_dataset_id: hksd-2xuw
+    archived: none
+    expected_sha256: null
+    snapshot_label: snapshot_not_identical_to_paper
+  year_min: 2001
+  year_max: 2021
+
+scope:
+  topic_patterns: ["cancer", "kidney"]
+  question_patterns: ["cancer", "kidney"]
+  allowed_units: ["%", "Number", "per 100,000", "cases per 100,000", "cases per 1,000,000", ""]
+
+analysis:
+  prefer_data_value_alt: true
+  suppress_markers: ["*", "**", "No data", "Not available", "Suppressed", "N/A", "NA", "-", "~"]
+  confidence_proxy: relative_interval_width
+
+# Every plotted series is pinned to exact values so that unlike measures are never pooled.
+series:
+  cancer_trend:
+    question: "Invasive cancer (all sites combined), incidence"
+    datavaluetype: "Average Annual Age-adjusted Rate"
+    datavalueunit: "per 100,000"
+    datasource: "Statewide central cancer registries"
+    stratificationcategory1: Overall
+    stratification1: Overall
+    locationabbr: US
+  kidney_states:
+    question: "Prevalence of chronic kidney disease among adults aged >= 18 years"
+    datavaluetype: "Age-adjusted Prevalence"
+    datavalueunit: "%"
+    datasource: BRFSS
+    stratificationcategory1: Overall
+    stratification1: Overall
+    year: latest
+  cancer_sex:
+    question: "Invasive cancer (all sites combined), incidence"
+    datavaluetype: "Average Annual Number"
+    datavalueunit: ""
+    datasource: "Statewide central cancer registries"
+    stratificationcategory1: Gender
+    locationabbr: US
+  kidney_age:
+    question: "Prevalence of chronic kidney disease among adults aged >= 18 years"
+    datavaluetype: "Crude Prevalence"
+    datavalueunit: "%"
+    datasource: BRFSS
+    stratificationcategory1: Age
+    locationabbr: US
+
+output:
+  dpi: 300
+  figure_format: png

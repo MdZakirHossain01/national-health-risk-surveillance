@@ -1,0 +1,17 @@
+{
+  "figure": 2,
+  "available": true,
+  "title": "Chronic kidney disease prevalence by location",
+  "note": "BRFSS, adults, latest year. US value in orange",
+  "snapshot_label": "paper_cited_mirror_not_verifiable_against_cdc",
+  "filters": {
+    "question": "Prevalence of chronic kidney disease among adults aged >= 18 years",
+    "datavaluetype": "Age-adjusted Prevalence",
+    "datavalueunit": "%",
+    "datasource": "BRFSS",
+    "stratificationcategory1": "Overall",
+    "stratification1": "Overall",
+    "year": "latest"
+  },
+  "source_rows": 55
+}

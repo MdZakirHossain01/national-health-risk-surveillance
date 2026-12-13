@@ -1,0 +1,17 @@
+{
+  "figure": 1,
+  "available": true,
+  "title": "Invasive cancer incidence, all sites, United States",
+  "note": "Overlapping 5-year averages. Incidence, not prevalence",
+  "snapshot_label": "paper_cited_mirror_not_verifiable_against_cdc",
+  "filters": {
+    "question": "Invasive cancer (all sites combined), incidence",
+    "datavaluetype": "Average Annual Age-adjusted Rate",
+    "datavalueunit": "per 100,000",
+    "datasource": "Statewide central cancer registries",
+    "stratificationcategory1": "Overall",
+    "stratification1": "Overall",
+    "locationabbr": "US"
+  },
+  "source_rows": 8
+}

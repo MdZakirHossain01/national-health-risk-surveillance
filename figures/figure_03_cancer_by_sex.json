@@ -1,0 +1,16 @@
+{
+  "figure": 3,
+  "available": true,
+  "title": "Invasive cancer cases by sex, United States",
+  "note": "Average annual counts, overlapping 5-year periods",
+  "snapshot_label": "paper_cited_mirror_not_verifiable_against_cdc",
+  "filters": {
+    "question": "Invasive cancer (all sites combined), incidence",
+    "datavaluetype": "Average Annual Number",
+    "datavalueunit": "",
+    "datasource": "Statewide central cancer registries",
+    "stratificationcategory1": "Gender",
+    "locationabbr": "US"
+  },
+  "source_rows": 16
+}

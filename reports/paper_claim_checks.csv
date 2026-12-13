@@ -1,0 +1,8 @@
+paper_claim,holds,evidence_from_data
+Cancer increases steadily over the years,no,"US age-adjusted invasive cancer incidence per 100,000: 472.0 (2008-2012) to 449.2 (2015-2019)"
+Females record higher cancer numbers than males,no,Female exceeds male in 0 of 8 periods (US new cases)
+"Kidney disease prevalence by age group 18-44, 45-64, 65+",not testable,"0 rows use an age stratification; categories present: Gender, Overall, Race/Ethnicity"
+Cancer prevalence of about 9 to 11 percent (Figure 1),not testable,0 Cancer rows measure cancer prevalence
+"Illinois, Michigan, North Dakota and Oklahoma are near 100 percent confidence",no,"Percentile rank plotted: Illinois 17, Michigan 94, North Dakota 18, Oklahoma 96"
+"New Jersey, Mississippi and Guam are below 20 percent",partly,"Percentile rank plotted: New Jersey 78, Mississippi 74, Guam 4"
+Higher percentile means more accurate data,no,"The plotted quantity is a rank of summed upper limits, which adds values of unrelated units. Its rank correlation with the row count is 0.75"
